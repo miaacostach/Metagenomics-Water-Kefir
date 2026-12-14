@@ -1,0 +1,152 @@
+[2026-11-29 19:32:33,635] root                                               [DEBUG  ]  Logging to file: /tmp/tmptkckinab/multiqc.log
+[2026-11-29 19:32:34,067] multiqc.core.update_config                         [DEBUG  ]  This is MultiQC v1.35
+[2026-11-29 19:32:34,067] multiqc.core.update_config                         [DEBUG  ]  Running Python 3.13.18 (main, Oct 26 2026, 15:28:15) [GCC 13.3.0]
+[2026-11-29 19:32:34,072] urllib3.connectionpool                             [DEBUG  ]  Starting new HTTPS connection (1): api.multiqc.info:443
+[2026-11-29 19:32:34,434] urllib3.connectionpool                             [DEBUG  ]  https://api.multiqc.info:443 "GET /version?version_multiqc=1.35&version_python=3.13.18&operating_system=Linux&is_docker=True&is_singularity=False&is_conda=False&is_uv=False&is_ci=False&is_notebook=False&ai_summary=False&ai_summary_full=False&ai_provider=seqera HTTP/1.1" 200 178
+[2026-11-29 19:32:34,435] multiqc.core.version_check                         [DEBUG  ]  Latest MultiQC version is v1.35, released 2026-05-13
+[2026-11-29 19:32:34,436] multiqc.multiqc                                    [DEBUG  ]  Working dir : /content
+[2026-11-29 19:32:34,436] multiqc.multiqc                                    [DEBUG  ]  Template    : default
+[2026-11-29 19:32:34,437] multiqc.multiqc                                    [DEBUG  ]  Command used: /usr/local/bin/multiqc -f /content/drive/MyDrive/meta_TFinal/resultados_fastp_1 -n reporte_multiqc_limpios -o /content/drive/MyDrive/meta_TFinal/reportes
+[2026-11-29 19:32:34,438] multiqc.core.file_search                           [INFO   ]  Search path: /content/drive/MyDrive/meta_TFinal/resultados_fastp_1
+[2026-11-29 19:32:34,439] multiqc.core.file_search                           [DEBUG  ]  Analysing modules: bases2fastq, cellranger_arc, cells2stats, deacon, hicstuff, hifi_trimmer, methurator, ribotish, ribowaltz, riker, seqkit, sompy, xenium, custom_content, ccs, ngsderive, purple, conpair, isoseq, lima, peddy, percolator, haplocheck, somalier, methylqa, mosdepth, phantompeakqualtools, qualimap, bamdst, preseq, hifiasm, quast, qorts, rna_seqc, rockhopper, rsem, rseqc, busco, checkm, bustools, goleft_indexcov, gffcompare, disambiguate, supernova, deeptools, sargasso, verifybamid, mirtrace, happy, mirtop, glimpse, gopeaks, homer, hops, macs2, theta2, snpeff, gatk, htseq, bcftools, featurecounts, fgbio, dragen, dragen_fastqc, dedup, pbmarkdup, damageprofiler, mapdamage, biobambam2, jcvi, mtnucratio, picard, vep, bakta, prokka, checkm2, qc3C, nanoq, nanostat, samblaster, samtools, bamtools, sambamba, ngsbits, pairtools, sexdeterrmine, seqera_cli, eigenstratdatabasetools, jellyfish, vcftools, longranger, stacks, varscan2, snippy, umicollapse, umitools, truvari, megahit, sincei, ganon, gtdbtk, bbmap, bismark, biscuit, diamond, hicexplorer, hicup, hicpro, salmon, kallisto, slamdunk, star, hisat2, tophat, bowtie2, bowtie1, hostile, cellranger, checkatlas, snpsplit, odgi, vg, pangolin, nextclade, freyja, humid, kat, leehom, librarian, nonpareil, adapterremoval, bbduk, clipandmerge, cutadapt, trim_galore, flexbar, sourmash, kaiju, kraken, malt, motus, trimmomatic, sickle, skewer, sortmerna, biobloomtools, seqfu, fastq_screen, fastqe, afterqc, fastp, fastqc, sequali, filtlong, prinseqplusplus, pychopper, porechop, pycoqc, minionqc, anglerfish, multivcfanalyzer, clusterflow, checkqc, bcl2fastq, bclconvert, interop, ivar, flash, seqyclean, optitype, whatshap, spaceranger, xenome, xengsort, metaphlan, sylphtax, seqwho, telseq, ataqv, mgikit, mosaicatcher, software_versions
+[2026-11-29 19:32:34,439] multiqc.core.file_search                           [DEBUG  ]  Search keys: adapterremoval, afterqc, anglerfish, ataqv, bakta, bamdst, bamtools, bases2fastq, bbduk, bbmap, bcftools, bcl2fastq, bclconvert, biobambam2, biobloomtools, biscuit, bismark, bowtie1, bowtie2, busco, bustools, ccs, cellranger, cellranger_arc, cells2stats, checkatlas, checkm, checkm2, checkqc, clipandmerge, clusterflow, conpair, custom_content, cutadapt, damageprofiler, deacon, dedup, deeptools, diamond, disambiguate, dragen, dragen_fastqc, eigenstratdatabasetools, fastp, fastq_screen, fastqc, fastqe, featurecounts, fgbio, filtlong, flash, flexbar, freyja, ganon, gatk, gffcompare, glimpse, goleft_indexcov, gopeaks, gtdbtk, haplocheck, happy, hicexplorer, hicpro, hicstuff, hicup, hifi_trimmer, hifiasm, hisat2, homer, hops, hostile, htseq, humid, interop, isoseq, ivar, jcvi, jellyfish, kaiju, kallisto, kat, kraken, leehom, librarian, lima, longranger, macs2, malt, mapdamage, megahit, metaphlan, methurator, methylqa, mgikit, minionqc, mirtop, mirtrace, mosaicatcher, mosdepth, motus, mtnucratio, multiqc_data, multivcfanalyzer, nanoq, nanostat, nextclade, ngsbits, ngsderive, nonpareil, odgi, optitype, pairtools, pangolin, pbmarkdup, peddy, percolator, phantompeakqualtools, picard, porechop, preseq, prinseqplusplus, prokka, purple, pychopper, pycoqc, qc3C, qorts, qualimap, quast, ribotish, ribowaltz, riker, rna_seqc, rockhopper, rsem, rseqc, salmon, sambamba, samblaster, samtools, sargasso, seqera_cli, seqfu, seqkit, sequali, seqwho, seqyclean, sexdeterrmine, sickle, sincei, skewer, slamdunk, snippy, snpeff, snpsplit, software_versions, somalier, sompy, sortmerna, sourmash, spaceranger, stacks, star, supernova, sylphtax, telseq, theta2, tophat, trim_galore, trimmomatic, truvari, umicollapse, umitools, varscan2, vcftools, vep, verifybamid, vg, whatshap, xengsort, xenium, xenome
+[2026-11-29 19:32:35,238] multiqc.report                                     [DEBUG  ]  Summary of files that were skipped by the search: |skipped_ignore_pattern: 10|, |skipped_filesize_limit: 20|, |skipped_module_specific_max_filesize: 40|, |skipped_no_match: 50|
+[2026-11-29 19:32:35,244] multiqc.core.exec_modules                          [DEBUG  ]  Running module: custom_content
+[2026-11-29 19:32:35,246] multiqc.core.exec_modules                          [DEBUG  ]  No samples found: custom_content
+[2026-11-29 19:32:35,247] multiqc.core.exec_modules                          [DEBUG  ]  Running module: fastp
+[2026-11-29 19:32:35,323] multiqc.modules.fastp.fastp                        [INFO   ]  Found 10 reports
+[2026-11-29 19:32:35,323] multiqc.modules.fastp.fastp                        [DEBUG  ]  No duplication rate plot data: SRR26348135
+[2026-11-29 19:32:35,324] multiqc.modules.fastp.fastp                        [DEBUG  ]  Read quality merged_and_filtered not found: SRR26348135
+[2026-11-29 19:32:35,324] multiqc.modules.fastp.fastp                        [DEBUG  ]  Content curve data merged_and_filtered not found: SRR26348135
+[2026-11-29 19:32:35,324] multiqc.modules.fastp.fastp                        [DEBUG  ]  Overrepresented sequences data merged_and_filtered not found: SRR26348135
+[2026-11-29 19:32:35,324] multiqc.modules.fastp.fastp                        [DEBUG  ]  No duplication rate plot data: SRR26348137
+[2026-11-29 19:32:35,325] multiqc.modules.fastp.fastp                        [DEBUG  ]  Read quality merged_and_filtered not found: SRR26348137
+[2026-11-29 19:32:35,325] multiqc.modules.fastp.fastp                        [DEBUG  ]  Content curve data merged_and_filtered not found: SRR26348137
+[2026-11-29 19:32:35,325] multiqc.modules.fastp.fastp                        [DEBUG  ]  Overrepresented sequences data merged_and_filtered not found: SRR26348137
+[2026-11-29 19:32:35,325] multiqc.modules.fastp.fastp                        [DEBUG  ]  No duplication rate plot data: SRR26348138
+[2026-11-29 19:32:35,326] multiqc.modules.fastp.fastp                        [DEBUG  ]  Read quality merged_and_filtered not found: SRR26348138
+[2026-11-29 19:32:35,326] multiqc.modules.fastp.fastp                        [DEBUG  ]  Content curve data merged_and_filtered not found: SRR26348138
+[2026-11-29 19:32:35,326] multiqc.modules.fastp.fastp                        [DEBUG  ]  Overrepresented sequences data merged_and_filtered not found: SRR26348138
+[2026-11-29 19:32:35,326] multiqc.modules.fastp.fastp                        [DEBUG  ]  No duplication rate plot data: SRR26348139
+[2026-11-29 19:32:35,327] multiqc.modules.fastp.fastp                        [DEBUG  ]  Read quality merged_and_filtered not found: SRR26348139
+[2026-11-29 19:32:35,327] multiqc.modules.fastp.fastp                        [DEBUG  ]  Content curve data merged_and_filtered not found: SRR26348139
+[2026-11-29 19:32:35,327] multiqc.modules.fastp.fastp                        [DEBUG  ]  Overrepresented sequences data merged_and_filtered not found: SRR26348139
+[2026-11-29 19:32:35,327] multiqc.modules.fastp.fastp                        [DEBUG  ]  No duplication rate plot data: SRR26348141
+[2026-11-29 19:32:35,328] multiqc.modules.fastp.fastp                        [DEBUG  ]  Read quality merged_and_filtered not found: SRR26348141
+[2026-11-29 19:32:35,328] multiqc.modules.fastp.fastp                        [DEBUG  ]  Content curve data merged_and_filtered not found: SRR26348141
+[2026-11-29 19:32:35,328] multiqc.modules.fastp.fastp                        [DEBUG  ]  Overrepresented sequences data merged_and_filtered not found: SRR26348141
+[2026-11-29 19:32:35,328] multiqc.modules.fastp.fastp                        [DEBUG  ]  No duplication rate plot data: SRR26348151
+[2026-11-29 19:32:35,329] multiqc.modules.fastp.fastp                        [DEBUG  ]  Read quality merged_and_filtered not found: SRR26348151
+[2026-11-29 19:32:35,329] multiqc.modules.fastp.fastp                        [DEBUG  ]  Content curve data merged_and_filtered not found: SRR26348151
+[2026-11-29 19:32:35,329] multiqc.modules.fastp.fastp                        [DEBUG  ]  Overrepresented sequences data merged_and_filtered not found: SRR26348151
+[2026-11-29 19:32:35,329] multiqc.modules.fastp.fastp                        [DEBUG  ]  No duplication rate plot data: SRR26348157
+[2026-11-29 19:32:35,330] multiqc.modules.fastp.fastp                        [DEBUG  ]  Read quality merged_and_filtered not found: SRR26348157
+[2026-11-29 19:32:35,330] multiqc.modules.fastp.fastp                        [DEBUG  ]  Content curve data merged_and_filtered not found: SRR26348157
+[2026-11-29 19:32:35,330] multiqc.modules.fastp.fastp                        [DEBUG  ]  Overrepresented sequences data merged_and_filtered not found: SRR26348157
+[2026-11-29 19:32:35,330] multiqc.modules.fastp.fastp                        [DEBUG  ]  No duplication rate plot data: SRR26348158
+[2026-11-29 19:32:35,331] multiqc.modules.fastp.fastp                        [DEBUG  ]  Read quality merged_and_filtered not found: SRR26348158
+[2026-11-29 19:32:35,331] multiqc.modules.fastp.fastp                        [DEBUG  ]  Content curve data merged_and_filtered not found: SRR26348158
+[2026-11-29 19:32:35,331] multiqc.modules.fastp.fastp                        [DEBUG  ]  Overrepresented sequences data merged_and_filtered not found: SRR26348158
+[2026-11-29 19:32:35,331] multiqc.modules.fastp.fastp                        [DEBUG  ]  No duplication rate plot data: SRR26348159
+[2026-11-29 19:32:35,332] multiqc.modules.fastp.fastp                        [DEBUG  ]  Read quality merged_and_filtered not found: SRR26348159
+[2026-11-29 19:32:35,332] multiqc.modules.fastp.fastp                        [DEBUG  ]  Content curve data merged_and_filtered not found: SRR26348159
+[2026-11-29 19:32:35,332] multiqc.modules.fastp.fastp                        [DEBUG  ]  Overrepresented sequences data merged_and_filtered not found: SRR26348159
+[2026-11-29 19:32:35,332] multiqc.modules.fastp.fastp                        [DEBUG  ]  No duplication rate plot data: SRR26348161
+[2026-11-29 19:32:35,333] multiqc.modules.fastp.fastp                        [DEBUG  ]  Read quality merged_and_filtered not found: SRR26348161
+[2026-11-29 19:32:35,333] multiqc.modules.fastp.fastp                        [DEBUG  ]  Content curve data merged_and_filtered not found: SRR26348161
+[2026-11-29 19:32:35,333] multiqc.modules.fastp.fastp                        [DEBUG  ]  Overrepresented sequences data merged_and_filtered not found: SRR26348161
+[2026-11-29 19:32:35,380] multiqc.report                                     [DEBUG  ]  Wrote data file multiqc_fastp.txt
+[2026-11-29 19:32:35,547] multiqc.report                                     [DEBUG  ]  Wrote data file multiqc_fastp.json
+[2026-11-29 19:32:35,613] multiqc.plots.plot                                 [DEBUG  ]  merge_with_previous for fastp_filtered_reads_plot: found old_data = False
+[2026-11-29 19:32:35,613] multiqc.plots.plot                                 [DEBUG  ]  merge_with_previous for fastp_filtered_reads_plot: no old data or empty, using new data only
+[2026-11-29 19:32:35,920] multiqc.plots.plot                                 [DEBUG  ]  merge_with_previous for fastp-duprates-plot: found old_data = False
+[2026-11-29 19:32:35,920] multiqc.plots.plot                                 [DEBUG  ]  merge_with_previous for fastp-duprates-plot: no old data or empty, using new data only
+[2026-11-29 19:32:35,932] multiqc.plots.plot                                 [DEBUG  ]  merge_with_previous for fastp-insert-size-plot: found old_data = False
+[2026-11-29 19:32:35,932] multiqc.plots.plot                                 [DEBUG  ]  merge_with_previous for fastp-insert-size-plot: no old data or empty, using new data only
+[2026-11-29 19:32:35,966] multiqc.plots.plot                                 [DEBUG  ]  merge_with_previous for fastp-seq-quality-plot: found old_data = False
+[2026-11-29 19:32:35,966] multiqc.plots.plot                                 [DEBUG  ]  merge_with_previous for fastp-seq-quality-plot: no old data or empty, using new data only
+[2026-11-29 19:32:36,005] multiqc.plots.plot                                 [DEBUG  ]  merge_with_previous for fastp-seq-content-gc-plot: found old_data = False
+[2026-11-29 19:32:36,005] multiqc.plots.plot                                 [DEBUG  ]  merge_with_previous for fastp-seq-content-gc-plot: no old data or empty, using new data only
+[2026-11-29 19:32:36,045] multiqc.plots.plot                                 [DEBUG  ]  merge_with_previous for fastp-seq-content-n-plot: found old_data = False
+[2026-11-29 19:32:36,045] multiqc.plots.plot                                 [DEBUG  ]  merge_with_previous for fastp-seq-content-n-plot: no old data or empty, using new data only
+[2026-11-29 19:32:36,073] multiqc.plots.plot                                 [DEBUG  ]  merge_with_previous for fastp_overrepresented_sequences_plot: found old_data = False
+[2026-11-29 19:32:36,073] multiqc.plots.plot                                 [DEBUG  ]  merge_with_previous for fastp_overrepresented_sequences_plot: no old data or empty, using new data only
+[2026-11-29 19:32:36,074] multiqc.plots.table_object                         [DEBUG  ]  Table key 'samples' not found in data for 'fastp_top_overrepresented_sequences_table'. Skipping. Check for possible typos between data keys and header keys
+[2026-11-29 19:32:36,074] multiqc.plots.table_object                         [DEBUG  ]  Table key 'total_count' not found in data for 'fastp_top_overrepresented_sequences_table'. Skipping. Check for possible typos between data keys and header keys
+[2026-11-29 19:32:36,074] multiqc.plots.table_object                         [DEBUG  ]  Table key 'total_percent' not found in data for 'fastp_top_overrepresented_sequences_table'. Skipping. Check for possible typos between data keys and header keys
+[2026-11-29 19:32:36,074] multiqc.plots.plot                                 [DEBUG  ]  merge_with_previous for fastp_top_overrepresented_sequences_table: found old_data = False
+[2026-11-29 19:32:36,074] multiqc.plots.plot                                 [DEBUG  ]  merge_with_previous for fastp_top_overrepresented_sequences_table: no old data or empty, using new data only
+[2026-11-29 19:32:36,075] multiqc.base_module                                [DEBUG  ]  fastp: deleting attribute self.fastp_data
+[2026-11-29 19:32:36,075] multiqc.base_module                                [DEBUG  ]  fastp: deleting attribute self.fastp_duplication_plotdata
+[2026-11-29 19:32:36,075] multiqc.base_module                                [DEBUG  ]  fastp: deleting attribute self.fastp_insert_size_data
+[2026-11-29 19:32:36,075] multiqc.base_module                                [DEBUG  ]  fastp: deleting attribute self.fastp_all_data
+[2026-11-29 19:32:36,077] multiqc.base_module                                [DEBUG  ]  fastp: deleting attribute self.fastp_qual_plotdata
+[2026-11-29 19:32:36,077] multiqc.base_module                                [DEBUG  ]  fastp: deleting attribute self.fastp_gc_content_data
+[2026-11-29 19:32:36,077] multiqc.base_module                                [DEBUG  ]  fastp: deleting attribute self.fastp_n_content_data
+[2026-11-29 19:32:36,077] multiqc.base_module                                [DEBUG  ]  fastp: deleting attribute self.fastp_overrepresented_sequences
+[2026-11-29 19:32:36,077] multiqc.core.exec_modules                          [DEBUG  ]  Running module: fastqc
+[2026-11-29 19:32:36,537] multiqc.modules.fastqc.fastqc                      [INFO   ]  Found 20 reports
+[2026-11-29 19:32:36,538] multiqc.plots.plot                                 [DEBUG  ]  merge_with_previous for fastqc_sequence_counts_plot: found old_data = False
+[2026-11-29 19:32:36,539] multiqc.plots.plot                                 [DEBUG  ]  merge_with_previous for fastqc_sequence_counts_plot: no old data or empty, using new data only
+[2026-11-29 19:32:36,557] multiqc.plots.plot                                 [DEBUG  ]  merge_with_previous for fastqc_per_base_sequence_quality_plot: found old_data = False
+[2026-11-29 19:32:36,558] multiqc.plots.plot                                 [DEBUG  ]  merge_with_previous for fastqc_per_base_sequence_quality_plot: no old data or empty, using new data only
+[2026-11-29 19:32:36,574] multiqc.plots.plot                                 [DEBUG  ]  merge_with_previous for fastqc_per_sequence_quality_scores_plot: found old_data = False
+[2026-11-29 19:32:36,574] multiqc.plots.plot                                 [DEBUG  ]  merge_with_previous for fastqc_per_sequence_quality_scores_plot: no old data or empty, using new data only
+[2026-11-29 19:32:36,608] multiqc.plots.plot                                 [DEBUG  ]  merge_with_previous for fastqc_per_sequence_gc_content_plot: found old_data = False
+[2026-11-29 19:32:36,608] multiqc.plots.plot                                 [DEBUG  ]  merge_with_previous for fastqc_per_sequence_gc_content_plot: no old data or empty, using new data only
+[2026-11-29 19:32:36,636] multiqc.plots.plot                                 [DEBUG  ]  merge_with_previous for fastqc_per_base_n_content_plot: found old_data = False
+[2026-11-29 19:32:36,637] multiqc.plots.plot                                 [DEBUG  ]  merge_with_previous for fastqc_per_base_n_content_plot: no old data or empty, using new data only
+[2026-11-29 19:32:36,653] multiqc.plots.plot                                 [DEBUG  ]  merge_with_previous for fastqc_sequence_length_distribution_plot: found old_data = False
+[2026-11-29 19:32:36,653] multiqc.plots.plot                                 [DEBUG  ]  merge_with_previous for fastqc_sequence_length_distribution_plot: no old data or empty, using new data only
+[2026-11-29 19:32:36,667] multiqc.plots.plot                                 [DEBUG  ]  merge_with_previous for fastqc_sequence_duplication_levels_plot: found old_data = False
+[2026-11-29 19:32:36,667] multiqc.plots.plot                                 [DEBUG  ]  merge_with_previous for fastqc_sequence_duplication_levels_plot: no old data or empty, using new data only
+[2026-11-29 19:32:36,679] multiqc.plots.table_object                         [DEBUG  ]  Table key 'samples' not found in data for 'fastqc_top_overrepresented_sequences_table'. Skipping. Check for possible typos between data keys and header keys
+[2026-11-29 19:32:36,680] multiqc.plots.table_object                         [DEBUG  ]  Table key 'total_count' not found in data for 'fastqc_top_overrepresented_sequences_table'. Skipping. Check for possible typos between data keys and header keys
+[2026-11-29 19:32:36,680] multiqc.plots.table_object                         [DEBUG  ]  Table key 'total_percent' not found in data for 'fastqc_top_overrepresented_sequences_table'. Skipping. Check for possible typos between data keys and header keys
+[2026-11-29 19:32:36,680] multiqc.plots.plot                                 [DEBUG  ]  merge_with_previous for fastqc_top_overrepresented_sequences_table: found old_data = False
+[2026-11-29 19:32:36,680] multiqc.plots.plot                                 [DEBUG  ]  merge_with_previous for fastqc_top_overrepresented_sequences_table: no old data or empty, using new data only
+[2026-11-29 19:32:36,689] multiqc.plots.plot                                 [DEBUG  ]  merge_with_previous for fastqc_adapter_content_plot: found old_data = False
+[2026-11-29 19:32:36,689] multiqc.plots.plot                                 [DEBUG  ]  merge_with_previous for fastqc_adapter_content_plot: no old data or empty, using new data only
+[2026-11-29 19:32:36,703] multiqc.plots.plot                                 [DEBUG  ]  merge_with_previous for fastqc-status-check-heatmap: found old_data = False
+[2026-11-29 19:32:36,703] multiqc.plots.plot                                 [DEBUG  ]  merge_with_previous for fastqc-status-check-heatmap: no old data or empty, using new data only
+[2026-11-29 19:32:36,727] multiqc.report                                     [DEBUG  ]  Wrote data file multiqc_fastqc.txt
+[2026-11-29 19:32:36,730] multiqc.report                                     [DEBUG  ]  Wrote data file multiqc_fastqc.json
+[2026-11-29 19:32:36,731] multiqc.base_module                                [DEBUG  ]  fastqc: deleting attribute self.order_of_duplication_levels
+[2026-11-29 19:32:36,731] multiqc.base_module                                [DEBUG  ]  fastqc: deleting attribute self.status_colours
+[2026-11-29 19:32:36,731] multiqc.core.software_versions                     [DEBUG  ]  Reading software versions from config.software_versions
+[2026-11-29 19:32:36,739] multiqc.report                                     [DEBUG  ]  Wrote data file multiqc_software_versions.txt
+[2026-11-29 19:32:36,739] multiqc.core.write_results                         [DEBUG  ]  Rendering plots
+[2026-11-29 19:32:36,776] multiqc.plots.plot                                 [DEBUG  ]  merge_with_previous for general_stats_table: found old_data = False
+[2026-11-29 19:32:36,776] multiqc.plots.plot                                 [DEBUG  ]  merge_with_previous for general_stats_table: no old data or empty, using new data only
+[2026-11-29 19:32:36,844] multiqc.report                                     [DEBUG  ]  Wrote data file multiqc_general_stats.txt
+[2026-11-29 19:32:36,845] multiqc.report                                     [DEBUG  ]  Wrote data file multiqc_general_stats.json
+[2026-11-29 19:32:36,884] multiqc.core.ai                                    [DEBUG  ]  Saved AI prompt to multiqc_data/llms-full.txt
+[2026-11-29 19:32:36,894] multiqc.core.write_results                         [DEBUG  ]  Exporting plot data to files
+[2026-11-29 19:32:36,894] multiqc.report                                     [DEBUG  ]  Wrote data file fastp_filtered_reads_plot.txt
+[2026-11-29 19:32:36,900] multiqc.report                                     [DEBUG  ]  Wrote data file fastp-insert-size-plot.txt
+[2026-11-29 19:32:36,903] multiqc.report                                     [DEBUG  ]  Wrote data file fastp-seq-quality-plot_Read_1_Before_filtering.txt
+[2026-11-29 19:32:36,906] multiqc.report                                     [DEBUG  ]  Wrote data file fastp-seq-quality-plot_Read_1_After_filtering.txt
+[2026-11-29 19:32:36,909] multiqc.report                                     [DEBUG  ]  Wrote data file fastp-seq-quality-plot_Read_2_Before_filtering.txt
+[2026-11-29 19:32:36,911] multiqc.report                                     [DEBUG  ]  Wrote data file fastp-seq-quality-plot_Read_2_After_filtering.txt
+[2026-11-29 19:32:36,914] multiqc.report                                     [DEBUG  ]  Wrote data file fastp-seq-content-gc-plot_Read_1_Before_filtering.txt
+[2026-11-29 19:32:36,917] multiqc.report                                     [DEBUG  ]  Wrote data file fastp-seq-content-gc-plot_Read_1_After_filtering.txt
+[2026-11-29 19:32:36,920] multiqc.report                                     [DEBUG  ]  Wrote data file fastp-seq-content-gc-plot_Read_2_Before_filtering.txt
+[2026-11-29 19:32:36,923] multiqc.report                                     [DEBUG  ]  Wrote data file fastp-seq-content-gc-plot_Read_2_After_filtering.txt
+[2026-11-29 19:32:36,926] multiqc.report                                     [DEBUG  ]  Wrote data file fastp-seq-content-n-plot_Read_1_Before_filtering.txt
+[2026-11-29 19:32:36,929] multiqc.report                                     [DEBUG  ]  Wrote data file fastp-seq-content-n-plot_Read_1_After_filtering.txt
+[2026-11-29 19:32:36,932] multiqc.report                                     [DEBUG  ]  Wrote data file fastp-seq-content-n-plot_Read_2_Before_filtering.txt
+[2026-11-29 19:32:36,935] multiqc.report                                     [DEBUG  ]  Wrote data file fastp-seq-content-n-plot_Read_2_After_filtering.txt
+[2026-11-29 19:32:36,936] multiqc.report                                     [DEBUG  ]  Wrote data file fastqc_sequence_counts_plot.txt
+[2026-11-29 19:32:36,939] multiqc.report                                     [DEBUG  ]  Wrote data file fastqc_per_base_sequence_quality_plot.txt
+[2026-11-29 19:32:36,940] multiqc.report                                     [DEBUG  ]  Wrote data file fastqc_per_sequence_quality_scores_plot.txt
+[2026-11-29 19:32:36,951] multiqc.report                                     [DEBUG  ]  Wrote data file fastqc_per_sequence_gc_content_plot_Percentages.txt
+[2026-11-29 19:32:36,959] multiqc.report                                     [DEBUG  ]  Wrote data file fastqc_per_sequence_gc_content_plot_Counts.txt
+[2026-11-29 19:32:36,962] multiqc.report                                     [DEBUG  ]  Wrote data file fastqc_per_base_n_content_plot.txt
+[2026-11-29 19:32:36,964] multiqc.report                                     [DEBUG  ]  Wrote data file fastqc_sequence_length_distribution_plot.txt
+[2026-11-29 19:32:36,965] multiqc.report                                     [DEBUG  ]  Wrote data file fastqc_sequence_duplication_levels_plot.txt
+[2026-11-29 19:32:36,968] multiqc.report                                     [DEBUG  ]  Wrote data file fastqc_adapter_content_plot.txt
+[2026-11-29 19:32:36,969] multiqc.report                                     [DEBUG  ]  Wrote data file fastqc-status-check-heatmap.txt
+[2026-11-29 19:32:36,969] multiqc.core.write_results                         [DEBUG  ]  Moving data file from '/tmp/tmptkckinab/multiqc_data' to '/content/drive/MyDrive/meta_TFinal/reportes/reporte_multiqc_limpios_data'
+[2026-11-29 19:32:38,021] multiqc.core.write_results                         [INFO   ]  Data        : drive/MyDrive/meta_TFinal/reportes/reporte_multiqc_limpios_data   (overwritten)
+[2026-11-29 19:32:38,095] multiqc.core.write_results                         [DEBUG  ]  Compressing plot data
+[2026-11-29 19:32:38,506] multiqc.core.write_results                         [INFO   ]  Report      : drive/MyDrive/meta_TFinal/reportes/reporte_multiqc_limpios.html

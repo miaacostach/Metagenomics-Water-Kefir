@@ -1,0 +1,21 @@
+.	Basic Statistics	Per Base Sequence Quality	Per Tile Sequence Quality	Per Sequence Quality Scores	Per Base Sequence Content	Per Sequence GC Content	Per Base N Content	Sequence Length Distribution	Sequence Duplication Levels	Overrepresented Sequences	Adapter Content
+clean_SRR26348135_1	1	1	1	1	0.25	0.5	1	0.5	1	1	1
+clean_SRR26348135_2	1	0.5	0.25	1	0.25	0.5	1	0.5	1	1	1
+clean_SRR26348137_1	1	1	1	1	0.5	0.25	1	0.5	1	1	1
+clean_SRR26348137_2	1	0.5	0.25	1	0.5	0.25	1	0.5	1	1	1
+clean_SRR26348138_1	1	1	1	1	0.25	0.5	1	0.5	1	1	1
+clean_SRR26348138_2	1	0.5	0.25	1	0.25	0.5	1	0.5	1	1	1
+clean_SRR26348139_1	1	1	1	1	0.25	0.5	1	0.5	1	1	1
+clean_SRR26348139_2	1	0.5	0.25	1	0.25	0.5	1	0.5	1	1	1
+clean_SRR26348141_1	1	1	1	1	0.25	0.5	1	0.5	1	1	1
+clean_SRR26348141_2	1	0.5	0.25	1	0.25	0.5	1	0.5	1	1	1
+clean_SRR26348151_1	1	1	1	1	0.25	1	1	0.5	1	1	1
+clean_SRR26348151_2	1	0.5	0.25	1	0.25	1	1	0.5	1	1	1
+clean_SRR26348157_1	1	1	1	1	0.25	0.25	1	0.5	1	1	1
+clean_SRR26348157_2	1	0.5	0.25	1	0.5	0.25	1	0.5	1	1	1
+clean_SRR26348158_1	1	1	1	1	0.25	0.5	1	0.5	1	1	1
+clean_SRR26348158_2	1	0.5	0.25	1	0.25	0.5	1	0.5	1	1	1
+clean_SRR26348159_1	1	1	1	1	0.25	0.5	1	0.5	1	1	1
+clean_SRR26348159_2	1	0.5	0.25	1	0.25	0.5	1	0.5	1	1	1
+clean_SRR26348161_1	1	1	1	1	0.25	1	1	0.5	1	1	1
+clean_SRR26348161_2	1	0.5	0.25	1	0.25	1	1	0.5	1	1	1
